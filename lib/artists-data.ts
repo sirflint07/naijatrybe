@@ -1,0 +1,206 @@
+import type { Artist, Genre } from '@/lib/types';
+
+export const artists: Artist[] = [
+  {
+    id: 'burna-boy',
+    slug: 'burna-boy',
+    name: 'Burna Boy',
+    genre: 'Afrobeats',
+    country: 'Nigeria',
+    bio: 'Damini Ebunoluwa Ogulu, known professionally as Burna Boy, is one of the most influential African artists of his generation. The Port Harcourt native pioneered the fusion of Afrobeats, dancehall and reggae now known as Afrofusion, and became the first Nigerian artist to headline stadiums across the world. His self-proclaimed title of African Giant is backed by Grammy wins, chart records and a catalogue that has carried Nigerian sound to every continent.',
+    verified: true,
+    monthlyListeners: 28400000,
+    socials: { instagram: 'burnaboygram', twitter: 'burnaboy', youtube: 'BurnaBoy', spotify: 'burnaboy' },
+    albums: [
+      { title: 'I Told Them...', year: 2023, type: 'Album' },
+      { title: 'Love, Damini', year: 2022, type: 'Album' },
+      { title: 'Twice as Tall', year: 2020, type: 'Album' },
+      { title: 'African Giant', year: 2019, type: 'Album' },
+    ],
+  },
+  {
+    id: 'wizkid',
+    slug: 'wizkid',
+    name: 'Wizkid',
+    genre: 'Afrobeats',
+    country: 'Nigeria',
+    bio: 'Ayodeji Ibrahim Balogun, known as Wizkid or Big Wiz, rose from Lagos\u2019 Surulere district to become a global superstar. From his breakout with "Holla at Your Boy" to the history-making "Essence" with Tems, Wizkid has shaped the sound and business of Afrobeats for over a decade, collecting a Grammy, multiple BET Awards and sold-out shows at the O2 and Accor Arena along the way.',
+    verified: true,
+    monthlyListeners: 24900000,
+    socials: { instagram: 'wizkidayo', twitter: 'wizkidayo', youtube: 'Wizkid', spotify: 'wizkid' },
+    albums: [
+      { title: 'Morayo', year: 2024, type: 'Album' },
+      { title: 'More Love, Less Ego', year: 2022, type: 'Album' },
+      { title: 'Made in Lagos', year: 2020, type: 'Album' },
+    ],
+  },
+  {
+    id: 'davido',
+    slug: 'davido',
+    name: 'Davido',
+    genre: 'Afrobeats',
+    country: 'Nigeria',
+    bio: 'David Adedeji Adeleke, better known as Davido or OBO, is a defining voice of modern Afropop. Since his 2011 debut with "Back When", the Lagos-born, Atlanta-raised star has built one of Africa\u2019s biggest catalogues, championed new talent through his DMW label, and become famous for 30 Billion Gang generosity as much as for hits like "Fall" and "Unavailable".',
+    verified: true,
+    monthlyListeners: 22300000,
+    socials: { instagram: 'davido', twitter: 'davido', youtube: 'Davido', spotify: 'davido' },
+    albums: [
+      { title: '5ive', year: 2025, type: 'Album' },
+      { title: 'Timeless', year: 2023, type: 'Album' },
+      { title: 'A Better Time', year: 2020, type: 'Album' },
+    ],
+  },
+  {
+    id: 'tems',
+    slug: 'tems',
+    name: 'Tems',
+    genre: 'R&B',
+    country: 'Nigeria',
+    bio: 'Temilade Openiyi, known as Tems, brings a haunting, soulful voice to Afrobeats\u2019 global wave. After breaking through on "Essence", her feature on Wizkid\u2019s smash and collaborations with Future and Drake, she earned a Grammy for her contribution to Burna Boy\u2019s work and cemented her debut album \u2018Born in the Wild\u2019 as one of the most anticipated African releases of the decade.',
+    verified: true,
+    monthlyListeners: 16800000,
+    socials: { instagram: 'temsbaby', twitter: 'temsbaby', youtube: 'Tems', spotify: 'tems' },
+    albums: [{ title: 'Born in the Wild', year: 2024, type: 'Album' }],
+  },
+  {
+    id: 'asake',
+    slug: 'asake',
+    name: 'Asake',
+    genre: 'Amapiano',
+    country: 'Nigeria',
+    bio: 'Ahmed Ololade, known as Asake, took over Nigerian streets and charts with his signature blend of Fuji heritage, Amapiano log drums and street-pop energy. Signed to YBNL, his run of back-to-back hits from "Mr Money" to "Lonely at the Top" made him one of the fastest-rising superstars Africa has produced.',
+    verified: true,
+    monthlyListeners: 19200000,
+    socials: { instagram: 'asakemusic', twitter: 'asakemusic', youtube: 'Asake', spotify: 'asake' },
+    albums: [
+      { title: 'Lungu Boy', year: 2024, type: 'Album' },
+      { title: 'Work of Art', year: 2023, type: 'Album' },
+      { title: 'Mr Money With The Vibe', year: 2022, type: 'Album' },
+    ],
+  },
+  {
+    id: 'ayra-starr',
+    slug: 'ayra-starr',
+    name: 'Ayra Starr',
+    genre: 'Afrobeats',
+    country: 'Nigeria',
+    bio: 'Ayra Starr is the Beninese-Nigerian singer whose cosmic Afropop and fearless pen have made her the leading lady of the new school. Discovered on social media and signed to Mavin Records, her "Rush" became the most-streamed song by a Nigerian female artist, and her sophomore album confirmed her as a generational voice.',
+    verified: true,
+    monthlyListeners: 14500000,
+    socials: { instagram: 'ayrastarr', twitter: 'ayrastarr', youtube: 'AyraStarr', spotify: 'ayra-starr' },
+    albums: [
+      { title: 'The Year I Turned 21', year: 2024, type: 'Album' },
+      { title: '19 & Dangerous', year: 2021, type: 'Album' },
+    ],
+  },
+  {
+    id: 'rema',
+    slug: 'rema',
+    name: 'Rema',
+    genre: 'Afrobeats',
+    country: 'Nigeria',
+    bio: 'Divine Ikubor, known as Rema, is the Benin City innovator behind Afrobeats\u2019 biggest global crossover. "Calm Down" became the first African artist song to hit a billion Spotify streams, and his Afrowave experimentation \u2014 blending Indian, Caribbean and Nigerian influences \u2014 has made him one of the most exciting young artists in the world.',
+    verified: true,
+    monthlyListeners: 27100000,
+    socials: { instagram: 'heisrema', twitter: 'heisrema', youtube: 'Rema', spotify: 'rema' },
+    albums: [{ title: 'Heis', year: 2024, type: 'Album' }, { title: 'Rave & Roses', year: 2022, type: 'Album' }],
+  },
+  {
+    id: 'fireboy-dml',
+    slug: 'fireboy-dml',
+    name: 'Fireboy DML',
+    genre: 'Afrobeats',
+    country: 'Nigeria',
+    bio: 'Adedamola Adefolahan, known as Fireboy DML, is the poet of Afrobeats \u2014 a singer-songwriter whose introspective lyrics and soulful melodies set him apart. His debut "Laughter, Tears and Goosebumps" was a landmark independent-era album, and crossover hits like "Peru" and "Bandana" confirmed his range from heartbreak ballads to street anthems.',
+    verified: true,
+    monthlyListeners: 13400000,
+    socials: { instagram: 'fireboydml', twitter: 'fireboydml', youtube: 'FireboyDML', spotify: 'fireboy-dml' },
+    albums: [
+      { title: 'adedamola', year: 2024, type: 'Album' },
+      { title: 'Playboy', year: 2022, type: 'Album' },
+      { title: 'Apollo', year: 2020, type: 'Album' },
+    ],
+  },
+  {
+    id: 'kuje-kizito',
+    slug: 'kuje-kizito',
+    name: 'Kuje Kizito',
+    genre: 'Ogene',
+    country: 'Nigeria',
+    bio: 'Kuje Kizito is an Enugu-born highlifeexperimentalist reviving the Ogene sound for a new generation. Blending traditional Igbo instruments with contemporary percussion, his street parties and viral live sessions have made him a cult favourite across the South East.',
+    verified: false,
+    emerging: true,
+    monthlyListeners: 340000,
+    socials: { instagram: 'kujekizito', youtube: 'KujeKizito' },
+    albums: [{ title: 'Ogene Nights (EP)', year: 2025, type: 'EP' }],
+  },
+  {
+    id: 'mimmy-jones',
+    slug: 'mimmy-jones',
+    name: 'Mimmy Jones',
+    genre: 'Fuji',
+    country: 'Nigeria',
+    bio: 'Mimmy Jones is a rising Fuji vocalist carrying the Islamic-rooted genre into Lagos\u2019 newest clubs. Her command of talking drums and spontaneous Yoruba lyricism has earned her co-signs from the genre\u2019s veterans and a growing Gen Z following.',
+    verified: false,
+    emerging: true,
+    monthlyListeners: 210000,
+    socials: { instagram: 'mimmyjones', twitter: 'mimmyjones' },
+    albums: [{ title: 'Fuji Renaissance (EP)', year: 2025, type: 'EP' }],
+  },
+  {
+    id: 'teejay-highlife',
+    slug: 'teejay-highlife',
+    name: 'TeeJay Highlife',
+    genre: 'Highlife',
+    country: 'Nigeria',
+    bio: 'TeeJay Highlife is a guitarist and bandleader from Onitsha keeping the golden highlife sound alive. His live band tours the east coast of Nigeria every December, and his recordings blend vintage palm-wine guitar with modern production.',
+    verified: false,
+    emerging: true,
+    monthlyListeners: 180000,
+    socials: { instagram: 'teejayhighlife', youtube: 'TeeJayHighlife' },
+    albums: [{ title: 'Palmwine & Petals (EP)', year: 2024, type: 'EP' }],
+  },
+  {
+    id: 'sister-grace',
+    slug: 'sister-grace',
+    name: 'Sister Grace',
+    genre: 'Gospel',
+    country: 'Nigeria',
+    bio: 'Sister Grace is a Lagos-based gospel minister whose Sunday-live recordings regularly shut down the internet. Her voice carries the fire of the old Pentecostal choir tradition with the production polish of modern worship.',
+    verified: false,
+    emerging: true,
+    monthlyListeners: 420000,
+    socials: { instagram: 'sistergracemin', youtube: 'SisterGrace' },
+    albums: [{ title: 'Sunday Fire (Live)', year: 2025, type: 'Album' }],
+  },
+];
+
+export const emergingArtists = artists.filter((a) => a.emerging);
+export const popularArtists = artists.filter((a) => !a.emerging);
+
+export function getArtist(slug: string): Artist | undefined {
+  return artists.find((a) => a.slug === slug);
+}
+
+export function getArtistById(id: string): Artist | undefined {
+  return artists.find((a) => a.id === id);
+}
+
+export function artistName(id: string): string {
+  return getArtistById(id)?.name ?? 'Unknown Artist';
+}
+
+export const genreList: Genre[] = [
+  'Afrobeats',
+  'Fuji',
+  'Highlife',
+  'Gospel',
+  'Apala',
+  'Juju',
+  'Hip-Hop',
+  'Amapiano',
+  'Igbo Highlife',
+  'Ogene',
+  'Alte',
+  'R&B',
+];
